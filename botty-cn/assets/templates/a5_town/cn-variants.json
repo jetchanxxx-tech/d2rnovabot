@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "note": "Two observed 1280x720 A5 spawn renderings; navigation offsets unchanged. No general hardware or complete remote route certification.",
+  "variants": [
+    {
+      "asset": "a5_town_0__cn_20261127.png",
+      "canonical": "A5_TOWN_0",
+      "minimum_score": 0.9,
+      "same_anchor_centre": true,
+      "sha256": "f3eb530cc2846ce0a8bb01865eb5f0e0580d7865a3dc9784429fa167c4995aff"
+    },
+    {
+      "asset": "a5_town_0__cn_20261127_overlay.png",
+      "canonical": "A5_TOWN_0",
+      "minimum_score": 0.9,
+      "same_anchor_centre": true,
+      "sha256": "599cd47677f3fab28e301cfd5b7d2fa0a45bb0173f3f6cc0cae5935387f9579e"
+    },
+    {
+      "asset": "a5_town_1__cn_20261127.png",
+      "canonical": "A5_TOWN_1",
+      "minimum_score": 0.9,
+      "same_anchor_centre": true,
+      "sha256": "5a90ce2a9e9ce2e38fa14e8e8f87e373320f0489de764d2c4c6f5ceb4d132c84"
+    }
+  ]
+}

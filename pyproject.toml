@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "d2rbot-cn-kp"
+version = "0.1.0"
+description = "Calibration-gated online KP pixel bot for D2R CN"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "opencv-python>=4.8,<5", "mss>=9,<11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[project.scripts]
+d2rbot = "d2rbot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.setuptools.package-data]
+d2rbot = ["defaults.toml", "profile.example.json"]

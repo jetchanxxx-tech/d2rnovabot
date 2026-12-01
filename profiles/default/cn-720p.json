@@ -1,0 +1,909 @@
+{
+  "version": 1,
+  "calibrated": false,
+  "templates": {
+    "inventory_open": {
+      "file": "templates/inventory_open.png",
+      "roi": [
+        968,
+        80,
+        90,
+        40
+      ],
+      "threshold": 0.97
+    },
+    "stash_open": {
+      "file": "templates/stash_open.png",
+      "roi": [
+        90,
+        65,
+        355,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "shared_stash_selected": {
+      "file": "templates/shared_stash_selected.png",
+      "roi": [
+        170,
+        115,
+        68,
+        26
+      ],
+      "threshold": 0.95
+    },
+    "gem_stash_selected": {
+      "file": "templates/gem_stash_selected.png",
+      "roi": [
+        236,
+        115,
+        68,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "rune_stash_selected": {
+      "file": "templates/rune_stash_selected.png",
+      "roi": [
+        366,
+        115,
+        68,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "gold_deposit_button": {
+      "file": "templates/gold_deposit_button.png",
+      "roi": [
+        950,
+        510,
+        30,
+        33
+      ],
+      "threshold": 0.97
+    },
+    "gold_deposit_dialog": {
+      "file": "templates/gold_deposit_dialog.png",
+      "roi": [
+        605,
+        273,
+        75,
+        35
+      ],
+      "threshold": 0.97
+    },
+    "gold_deposit_confirm": {
+      "file": "templates/gold_deposit_confirm.png",
+      "roi": [
+        456,
+        368,
+        177,
+        34
+      ],
+      "threshold": 0.97
+    },
+    "gold_deposit_amount": {
+      "file": "templates/gold_deposit_amount.png",
+      "roi": [
+        688,
+        317,
+        65,
+        33
+      ],
+      "threshold": 0.97
+    },
+    "belt_expanded": {
+      "file": "templates/belt_expanded.png",
+      "roi": [
+        721,
+        561,
+        168,
+        12
+      ],
+      "threshold": 0.97
+    },
+    "main_hand": {
+      "file": "templates/main_hand.png",
+      "roi": [
+        544,
+        609,
+        33,
+        38
+      ],
+      "threshold": 0.95
+    },
+    "cta_hand": {
+      "file": "templates/cta_hand.png",
+      "roi": [
+        544,
+        609,
+        33,
+        38
+      ],
+      "threshold": 0.95
+    },
+    "in_game": {
+      "file": "templates/in_game.png",
+      "roi": [
+        387,
+        689,
+        180,
+        28
+      ],
+      "threshold": 0.95
+    },
+    "merc_alive": {
+      "file": "templates/merc_alive.png",
+      "roi": [
+        16,
+        21,
+        38,
+        36
+      ],
+      "threshold": 0.95
+    },
+    "a5_town": {
+      "file": "templates/a5_town.png",
+      "roi": [
+        1200,
+        45,
+        80,
+        65
+      ],
+      "threshold": 0.92
+    },
+    "save_exit": {
+      "file": "templates/save_exit.png",
+      "roi": [
+        532,
+        296,
+        213,
+        41
+      ],
+      "threshold": 0.96
+    },
+    "character_select": {
+      "file": "templates/character_select.png",
+      "roi": [
+        651,
+        630,
+        189,
+        38
+      ],
+      "threshold": 0.97
+    },
+    "lobby_button": {
+      "file": "templates/lobby_button.png",
+      "roi": [
+        651,
+        630,
+        189,
+        38
+      ],
+      "threshold": 0.97
+    },
+    "online_character_selected": {
+      "file": "templates/online_character_selected.png",
+      "roi": [
+        1038,
+        21,
+        109,
+        28
+      ],
+      "threshold": 0.97
+    },
+    "online_selected": {
+      "file": "templates/online_selected.png",
+      "roi": [
+        927,
+        494,
+        104,
+        32
+      ],
+      "threshold": 0.97
+    },
+    "online_lobby": {
+      "file": "templates/online_lobby.png",
+      "roi": [
+        927,
+        494,
+        104,
+        32
+      ],
+      "threshold": 0.97
+    },
+    "create_tab": {
+      "file": "templates/create_tab.png",
+      "roi": [
+        800,
+        35,
+        101,
+        31
+      ],
+      "threshold": 0.97
+    },
+    "create_form": {
+      "file": "templates/create_form.png",
+      "roi": [
+        848,
+        84,
+        80,
+        22
+      ],
+      "threshold": 0.97
+    },
+    "room_name": {
+      "file": "templates/room_name.png",
+      "roi": [
+        850,
+        106,
+        35,
+        18
+      ],
+      "threshold": 0.97
+    },
+    "room_password": {
+      "file": "templates/room_password.png",
+      "roi": [
+        850,
+        150,
+        35,
+        19
+      ],
+      "threshold": 0.97
+    },
+    "difficulty_hell": {
+      "file": "templates/difficulty_hell.png",
+      "roi": [
+        1021,
+        236,
+        79,
+        31
+      ],
+      "threshold": 0.97
+    },
+    "difficulty_hell_selected": {
+      "file": "templates/difficulty_hell_selected.png",
+      "roi": [
+        1018,
+        235,
+        85,
+        32
+      ],
+      "threshold": 0.97
+    },
+    "friends_join_disabled": {
+      "file": "templates/friends_join_disabled.png",
+      "roi": [
+        855,
+        331,
+        26,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "friends_join_toggle": {
+      "file": "templates/friends_join_toggle.png",
+      "roi": [
+        855,
+        331,
+        26,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "friends_join_enabled": {
+      "file": "templates/friends_join_enabled.png",
+      "roi": [
+        855,
+        331,
+        26,
+        26
+      ],
+      "threshold": 0.97
+    },
+    "create_submit": {
+      "file": "templates/create_submit.png",
+      "roi": [
+        905,
+        427,
+        148,
+        40
+      ],
+      "threshold": 0.96
+    },
+    "belt_1": {
+      "file": "templates/belt_1.png",
+      "roi": [
+        726,
+        676,
+        32,
+        36
+      ],
+      "threshold": 0.94
+    },
+    "belt_2": {
+      "file": "templates/belt_2.png",
+      "roi": [
+        767,
+        676,
+        32,
+        36
+      ],
+      "threshold": 0.94
+    },
+    "belt_3": {
+      "file": "templates/belt_3.png",
+      "roi": [
+        809,
+        676,
+        32,
+        36
+      ],
+      "threshold": 0.94
+    },
+    "belt_4": {
+      "file": "templates/belt_4.png",
+      "roi": [
+        850,
+        676,
+        32,
+        36
+      ],
+      "threshold": 0.94
+    },
+    "red_portal": {
+      "file": "templates/red_portal.png",
+      "roi": [
+        0,
+        90,
+        850,
+        470
+      ],
+      "threshold": 0.8
+    },
+    "pindle_entry": {
+      "file": "templates/pindle_entry.png",
+      "roi": [
+        1165,
+        45,
+        115,
+        70
+      ],
+      "threshold": 0.95
+    },
+    "skill_nova": {
+      "file": "templates/skill_nova.png",
+      "roi": [
+        382,
+        608,
+        41,
+        40
+      ],
+      "threshold": 0.94
+    },
+    "skill_teleport": {
+      "file": "templates/skill_teleport.png",
+      "roi": [
+        502,
+        608,
+        41,
+        40
+      ],
+      "threshold": 0.94
+    },
+    "skill_es": {
+      "file": "templates/skill_es.png",
+      "roi": [
+        542,
+        608,
+        41,
+        40
+      ],
+      "threshold": 0.94
+    },
+    "skill_thunder_storm": {
+      "file": "templates/skill_thunder_storm.png",
+      "roi": [
+        582,
+        608,
+        41,
+        40
+      ],
+      "threshold": 0.94
+    },
+    "character_dead": {
+      "file": "templates/character_dead.png",
+      "roi": [
+        535,
+        215,
+        212,
+        75
+      ],
+      "threshold": 0.94
+    },
+    "energy_shield_active": {
+      "file": "templates/energy_shield_active.png",
+      "roi": [
+        615,
+        140,
+        55,
+        190
+      ],
+      "threshold": 0.87
+    },
+    "revive_option": {
+      "file": "templates/revive_option.png",
+      "roi": [
+        160,
+        100,
+        960,
+        440
+      ],
+      "threshold": 0.94
+    },
+    "weapon_set_1": {
+      "file": "templates/weapon-set-1.png",
+      "roi": [
+        845,
+        128,
+        76,
+        22
+      ],
+      "threshold": 0.97
+    },
+    "weapon_set_2": {
+      "file": "templates/weapon-set-2.png",
+      "roi": [
+        845,
+        128,
+        76,
+        22
+      ],
+      "threshold": 0.97
+    },
+    "energy_shield_outdoors": {
+      "file": "templates/energy-shield-outdoors.png",
+      "roi": [
+        615,
+        140,
+        55,
+        190
+      ],
+      "threshold": 0.9
+    },
+    "on_hand_zero_gold": {
+      "file": "templates/on-hand-zero-gold.png",
+      "roi": [
+        977,
+        517,
+        86,
+        18
+      ],
+      "threshold": 0.995
+    },
+    "energy_shield_portal": {
+      "file": "templates/energy-shield-portal.png",
+      "roi": [
+        615,
+        140,
+        55,
+        190
+      ],
+      "threshold": 0.92
+    },
+    "on_hand_zero_gold_recovery": {
+      "file": "templates/on-hand-zero-gold-recovery.png",
+      "roi": [
+        977,
+        517,
+        86,
+        18
+      ],
+      "threshold": 0.995
+    },
+    "recovery_helm": {
+      "file": "templates/recovery_helm.png",
+      "roi": [
+        975,
+        131,
+        65,
+        64
+      ],
+      "threshold": 0.98
+    },
+    "recovery_armor": {
+      "file": "templates/recovery_armor.png",
+      "roi": [
+        975,
+        214,
+        66,
+        91
+      ],
+      "threshold": 0.98
+    },
+    "recovery_gloves": {
+      "file": "templates/recovery_gloves.png",
+      "roi": [
+        848,
+        294,
+        65,
+        63
+      ],
+      "threshold": 0.98
+    },
+    "recovery_boots": {
+      "file": "templates/recovery_boots.png",
+      "roi": [
+        1103,
+        294,
+        65,
+        63
+      ],
+      "threshold": 0.98
+    },
+    "pindle_name": {
+      "file": "templates/pindle-name-cn.png",
+      "roi": [
+        590,
+        18,
+        100,
+        28
+      ],
+      "threshold": 0.93
+    },
+    "nova_selected": {
+      "file": "templates/nova-selected-cn.png",
+      "roi": [
+        660,
+        669,
+        50,
+        48
+      ],
+      "threshold": 0.95
+    },
+    "recovery_empty_helm": {
+      "file": "templates/recovery_empty_helm.png",
+      "roi": [
+        979,
+        135,
+        57,
+        56
+      ],
+      "threshold": 0.97
+    },
+    "recovery_empty_armor": {
+      "file": "templates/recovery_empty_armor.png",
+      "roi": [
+        979,
+        218,
+        58,
+        83
+      ],
+      "threshold": 0.97
+    },
+    "recovery_empty_gloves": {
+      "file": "templates/recovery_empty_gloves.png",
+      "roi": [
+        852,
+        298,
+        57,
+        55
+      ],
+      "threshold": 0.97
+    },
+    "recovery_empty_boots": {
+      "file": "templates/recovery_empty_boots.png",
+      "roi": [
+        1107,
+        298,
+        57,
+        55
+      ],
+      "threshold": 0.97
+    }
+  },
+  "meters": {
+    "health": {
+      "roi": [
+        302,
+        608,
+        6,
+        105
+      ],
+      "fill_bgr_min": [
+        170,
+        80,
+        25
+      ],
+      "fill_bgr_max": [
+        15,
+        255,
+        255
+      ],
+      "empty_bgr_min": [
+        0,
+        0,
+        0
+      ],
+      "empty_bgr_max": [
+        179,
+        79,
+        255
+      ],
+      "color_space": "hsv",
+      "min_coverage": 0.85,
+      "empty_fraction": 0,
+      "full_fraction": 0.98
+    },
+    "mana": {
+      "roi": [
+        966,
+        608,
+        6,
+        105
+      ],
+      "fill_bgr_min": [
+        90,
+        80,
+        25
+      ],
+      "fill_bgr_max": [
+        135,
+        255,
+        255
+      ],
+      "empty_bgr_min": [
+        0,
+        0,
+        0
+      ],
+      "empty_bgr_max": [
+        179,
+        79,
+        255
+      ],
+      "color_space": "hsv",
+      "min_coverage": 0.85,
+      "empty_fraction": 0,
+      "full_fraction": 0.99
+    },
+    "merc_health": {
+      "roi": [
+        16,
+        14,
+        39,
+        5
+      ],
+      "fill_bgr_min": [
+        35,
+        100,
+        50
+      ],
+      "fill_bgr_max": [
+        85,
+        255,
+        255
+      ],
+      "empty_bgr_min": [
+        0,
+        0,
+        0
+      ],
+      "empty_bgr_max": [
+        179,
+        99,
+        255
+      ],
+      "color_space": "hsv",
+      "min_coverage": 0.85,
+      "empty_fraction": 0,
+      "full_fraction": 1
+    }
+  },
+  "routes": {},
+  "loot_templates": [],
+  "sensors": {
+    "inventory": {
+      "scene": "inventory_open",
+      "grid": [
+        845,
+        367,
+        328,
+        132
+      ],
+      "columns": 10,
+      "rows": 4,
+      "usable_columns": 8,
+      "reference": "references/inventory-grid.png",
+      "empty_cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "mode": "per_cell",
+      "max_mean_error": 8.0,
+      "inset": 4
+    },
+    "belt": {
+      "scene": "belt_expanded",
+      "grid": [
+        724,
+        563,
+        162,
+        152
+      ],
+      "columns": 4,
+      "rows": 4,
+      "usable_columns": 4,
+      "reference": "references/belt-grid.png",
+      "empty_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "mode": "prototype",
+      "max_mean_error": 8.0,
+      "inset": 5
+    },
+    "gold": {
+      "on_hand": [
+        977,
+        517,
+        86,
+        18
+      ],
+      "shared": [
+        238,
+        521,
+        86,
+        16
+      ],
+      "shared_capacity": 10000000,
+      "dialog_amount": [
+        539,
+        322,
+        190,
+        23
+      ]
+    }
+  }
+}

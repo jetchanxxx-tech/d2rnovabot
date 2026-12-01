@@ -1,0 +1,21 @@
+{
+  "source_frame": "cn-council-landing-1.png",
+  "calibration_proof": "council-interior-world-proof.json",
+  "nodes": {
+    "227": [
+      -132.80071878759247,
+      364.03885453317645
+    ],
+    "230": [
+      16.6332,
+      202.2547
+    ]
+  },
+  "second_cast_annotation": {
+    "image": "cast.png",
+    "point": [
+      264,
+      211
+    ]
+  }
+}

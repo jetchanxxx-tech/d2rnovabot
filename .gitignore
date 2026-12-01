@@ -1,0 +1,24 @@
+# Credentials, user settings and runtime history are never published.
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.bak
+*.log
+build/
+dist/
+releases/
+botty-cn/config/custom.ini
+profiles/local/
+botty-cn/log/
+log/
+runtime/*
+!runtime/ocr/
+runtime/ocr/*
+!runtime/ocr/tessdata/
+*.tmp

@@ -1,0 +1,21 @@
+{
+  "source_frame": "info_failed_game_20261128_050752.png",
+  "calibration_proof": "trav-050752-feature-proof.json",
+  "nodes": {
+    "227": [
+      329.3628018773008,
+      147.28379540576384
+    ],
+    "230": [
+      474.8587,
+      -17.8107
+    ]
+  },
+  "second_cast_annotation": {
+    "image": "cast.png",
+    "point": [
+      264,
+      211
+    ]
+  }
+}

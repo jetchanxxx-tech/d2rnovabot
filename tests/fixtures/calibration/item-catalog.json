@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "locale": "zhCN-Will",
+  "items": [
+    {
+      "key": "rvl",
+      "name": "大紫",
+      "kind": "full_rejuvenation"
+    },
+    {
+      "key": "gzv",
+      "name": "无瑕的紫宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "gly",
+      "name": "无瑕的黄宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "glb",
+      "name": "无瑕的蓝宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "glg",
+      "name": "无瑕的绿宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "glr",
+      "name": "无瑕的红宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "glw",
+      "name": "无瑕的钻石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "skl",
+      "name": "无瑕疵的头骨宝石",
+      "kind": "flawless_gem"
+    },
+    {
+      "key": "r16",
+      "name": "艾欧符文#16",
+      "kind": "rune"
+    },
+    {
+      "key": "r13",
+      "name": "沙伊符文#13",
+      "kind": "rune"
+    },
+    {
+      "key": "r31",
+      "name": "扎哈符文#31",
+      "kind": "rune"
+    },
+    {
+      "key": "r33",
+      "name": "佐德符文#33",
+      "kind": "rune"
+    },
+    {
+      "key": "r32",
+      "name": "查姆符文#32",
+      "kind": "rune"
+    },
+    {
+      "key": "r30",
+      "name": "贝符文#30",
+      "kind": "rune"
+    },
+    {
+      "key": "r29",
+      "name": "瑟符文#29",
+      "kind": "rune"
+    },
+    {
+      "key": "r28",
+      "name": "罗符文#28",
+      "kind": "rune"
+    },
+    {
+      "key": "r27",
+      "name": "欧姆符文#27",
+      "kind": "rune"
+    },
+    {
+      "key": "r26",
+      "name": "伐克斯符文#26",
+      "kind": "rune"
+    },
+    {
+      "key": "r25",
+      "name": "古尔符文#25",
+      "kind": "rune"
+    },
+    {
+      "key": "r24",
+      "name": "伊司特符文#24",
+      "kind": "rune"
+    },
+    {
+      "key": "r23",
+      "name": "玛尔符文#23",
+      "kind": "rune"
+    },
+    {
+      "key": "r22",
+      "name": "乌姆符文#22",
+      "kind": "rune"
+    },
+    {
+      "key": "r21",
+      "name": "普尔符文#21",
+      "kind": "rune"
+    },
+    {
+      "key": "r20",
+      "name": "兰姆符文#20",
+      "kind": "rune"
+    },
+    {
+      "key": "r19",
+      "name": "法尔符文#19",
+      "kind": "rune"
+    },
+    {
+      "key": "r18",
+      "name": "科符文#18",
+      "kind": "rune"
+    },
+    {
+      "key": "r17",
+      "name": "卢姆符文#17",
+      "kind": "rune"
+    },
+    {
+      "key": "r15",
+      "name": "海尔符文#15",
+      "kind": "rune"
+    },
+    {
+      "key": "r14",
+      "name": "多尔符文#14",
+      "kind": "rune"
+    },
+    {
+      "key": "r12",
+      "name": "索尔符文#12",
+      "kind": "rune"
+    },
+    {
+      "key": "r11",
+      "name": "安姆符文#11",
+      "kind": "rune"
+    },
+    {
+      "key": "r10",
+      "name": "图尔符文#10",
+      "kind": "rune"
+    },
+    {
+      "key": "r09",
+      "name": "欧特符文#09",
+      "kind": "rune"
+    },
+    {
+      "key": "r08",
+      "name": "拉尔符文#08",
+      "kind": "rune"
+    },
+    {
+      "key": "r07",
+      "name": "塔尔符文#07",
+      "kind": "rune"
+    },
+    {
+      "key": "r06",
+      "name": "伊司符文#06",
+      "kind": "rune"
+    },
+    {
+      "key": "r05",
+      "name": "艾斯符文#05",
+      "kind": "rune"
+    },
+    {
+      "key": "r04",
+      "name": "奈夫符文#04",
+      "kind": "rune"
+    },
+    {
+      "key": "r03",
+      "name": "提尔符文#03",
+      "kind": "rune"
+    },
+    {
+      "key": "r02",
+      "name": "艾德符文#02",
+      "kind": "rune"
+    },
+    {
+      "key": "r01",
+      "name": "艾尔符文#01",
+      "kind": "rune"
+    }
+  ]
+}

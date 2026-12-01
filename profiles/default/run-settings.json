@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "routes": [
+    "run_pindle"
+  ],
+  "character_policy": "current_online"
+}

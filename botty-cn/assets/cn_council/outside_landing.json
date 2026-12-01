@@ -1,0 +1,21 @@
+{
+  "source_frame": "runtime/backups/20261128-pickup-approach/cn-council-landing-3.png",
+  "calibration_proof": "close-outside-calibration-proof.json",
+  "nodes": {
+    "227": [
+      690.9329833984375,
+      364.5159912109375
+    ],
+    "230": [
+      838.8343,
+      195.0194
+    ]
+  },
+  "second_cast_annotation": {
+    "image": "cast.png",
+    "point": [
+      264,
+      211
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "template": "trav-waypoint.png",
+  "threshold": 0.94,
+  "search_roi": [
+    0,
+    0,
+    1280,
+    620
+  ],
+  "click_offset": [
+    0,
+    0
+  ]
+}

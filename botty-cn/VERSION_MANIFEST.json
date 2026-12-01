@@ -1,0 +1,21 @@
+{
+  "version": "0.2.4",
+  "release_version": "0.2.4-cn.20261202.1",
+  "release_date": "2026-12-02",
+  "changes": [
+    "227 fixed Nova 5 seconds",
+    "230 local tri-state enemy perception; 1s bursts, total cast <=5s",
+    "existing two-point loot and portal return retained"
+  ],
+  "acceptance": {
+    "targeted_offline_tests": true,
+    "latest_live_game": false,
+    "long_run": false,
+    "cross_machine": false,
+    "all_council_kills_confirmed": false
+  },
+  "notes": [
+    "Legacy optimization helper modules are not claimed to be wired or verified.",
+    "Local hover perception can miss hidden/out-of-range enemies."
+  ]
+}

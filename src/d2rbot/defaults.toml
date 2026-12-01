@@ -1,0 +1,71 @@
+# 示例键位/阈值不是已验证的账号配置；先完成国服实机校准。
+[game]
+mode = "online"
+process_name = "D2R.exe"
+room_prefix = "kp"
+password_env = "D2RBOT_GAME_PASSWORD"
+difficulty = "hell"
+max_games = 10
+max_runtime_seconds = 3600
+cooldown_seconds = 30
+
+[window]
+width = 1280
+height = 720
+
+[keys]
+teleport = "f1"
+nova = "f2"
+energy_shield = "f4"
+thunder_storm = "f5"
+battle_command = "f6"
+battle_orders = "f7"
+weapon_swap = "w"
+show_items = "alt"
+
+[timing]
+cast_seconds = 0.55
+poll_seconds = 0.1
+stage_timeout = 30
+combat_timeout = 12
+frame_max_age = 0.5
+
+[protection]
+health_potion = 0.80
+mana_potion = 0.75
+rejuv_health = 0.50
+rejuv_mana = 0.30
+exit_health = 0.25
+exit_mana = 0.08
+merc_health_potion = 0.70
+merc_rejuv = 0.35
+potion_cooldown = 1.0
+recovery_timeout = 4.0
+
+[[belt]]
+key = "1"
+kind = "health"
+template = "belt_1"
+
+[[belt]]
+key = "2"
+kind = "mana"
+template = "belt_2"
+
+[[belt]]
+key = "3"
+kind = "rejuv"
+template = "belt_3"
+
+[[belt]]
+key = "4"
+kind = "rejuv"
+template = "belt_4"
+
+[paths]
+profile = "profiles/local/cn-720p.json"
+state = "runtime/state.json"
+logs = "runtime/logs"
+
+[loot]
+enabled = false
